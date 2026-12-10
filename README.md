@@ -55,7 +55,7 @@ Replace this picture with your own. Add one entry of your own in the app, take a
 
 ## AI log
 
-I used AI sor solving todos
+I used AI for solving todos
 
 ## Next weeks
 
