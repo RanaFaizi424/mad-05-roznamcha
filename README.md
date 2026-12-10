@@ -55,7 +55,7 @@ Replace this picture with your own. Add one entry of your own in the app, take a
 
 ## AI log
 
-From this week, AI may write code with you (AI Level 2), and you keep a log of how you used it. The log is the file `AI_LOG.md`, next to this README. The handout says what goes in it.
+I used AI sor solving todos
 
 ## Next weeks
 
